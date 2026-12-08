@@ -14,11 +14,11 @@ x install harbor
 
 ## Code insight
 
-Total: **922,055** lines of code across **2682** files in the top 5 languages.
+Total: **922,158** lines of code across **2682** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 507,699 | 16,186 | 79,128 | 1739 |
+| Python | 507,802 | 16,190 | 79,143 | 1739 |
 | Json | 364,076 | 0 | 2 | 257 |
 | Tsx | 22,307 | 188 | 1,286 | 103 |
 | Sh | 8,977 | 1,713 | 2,168 | 380 |
@@ -33,26 +33,26 @@ Total: **922,055** lines of code across **2682** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.28.0` (2026-12-04)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-08
 
 ## Popularity
 
-- **Stars**: 7,776 · **Forks**: 2,381 · **Open issues**: 676 · **Contributors**: 433
+- **Stars**: 7,832 · **Forks**: 2,392 · **Open issues**: 678 · **Contributors**: 433
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 1658 · **Open PRs**: 606 · **Closed issues**: 236 · **Open issues**: 440 · **Commits**: 2125
+- **Releases**: 33 · **Merged PRs**: 1660 · **Open PRs**: 616 · **Closed issues**: 236 · **Open issues**: 442 · **Commits**: 2127
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 17 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 33 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-16 | 33 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-08 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 17 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-13 | 33 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-18 | 33 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for harbor lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:19:40Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:28:51Z._
