@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/harbor-framework/harbor/releases/488362033",
-  "assets_url": "https://api.github.com/repos/harbor-framework/harbor/releases/488362033/assets",
-  "upload_url": "https://uploads.github.com/repos/harbor-framework/harbor/releases/488362033/assets{?name,label}",
-  "html_url": "https://github.com/harbor-framework/harbor/releases/tag/v0.30.0",
-  "id": 488362033,
+  "url": "https://api.github.com/repos/harbor-framework/harbor/releases/491971256",
+  "assets_url": "https://api.github.com/repos/harbor-framework/harbor/releases/491971256/assets",
+  "upload_url": "https://uploads.github.com/repos/harbor-framework/harbor/releases/491971256/assets{?name,label}",
+  "html_url": "https://github.com/harbor-framework/harbor/releases/tag/v0.31.0",
+  "id": 491971256,
   "author": {
     "login": "alexgshaw",
     "id": 47223609,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOPYWqY84dG9Ax",
-  "tag_name": "v0.30.0",
+  "node_id": "RE_kwDOPYWqY84dUuK4",
+  "tag_name": "v0.31.0",
   "target_commitish": "main",
-  "name": "v0.30.0",
+  "name": "v0.31.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-18T19:13:09Z",
-  "updated_at": "2026-12-18T19:13:19Z",
-  "published_at": "2026-12-18T19:13:19Z",
+  "created_at": "2026-12-21T22:50:13Z",
+  "updated_at": "2026-12-21T22:50:24Z",
+  "published_at": "2026-12-21T22:50:24Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/harbor-framework/harbor/tarball/v0.30.0",
-  "zipball_url": "https://api.github.com/repos/harbor-framework/harbor/zipball/v0.30.0",
-  "body": "## What's Changed\n* Expose leaderboard config JSON schemas in the CLI by @alexgshaw in https://github.com/harbor-framework/harbor/pull/4894\n* docs: add the ATIF v2 transition plan by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4896\n* docs: highlight what v1 and v2 mean in the ATIF v2 transition by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4897\n* docs: use major versions for --atif-version and rename the conversion flag by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4903\n* feat(viewer): label the trajectory's ATIF version and flag a v2 file by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4905\n* docs: describe --atif-version as major versions only by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4909\n* feat: add the --atif-version setting by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4907\n* feat: make --atif-version a repeatable flag by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4911\n* docs: explain adapter plugins and fix the atif convert examples by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4913\n* feat: write ATIF v2 from native logs through the atif adapters by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4914\n* fix: do not keep a previous step's ATIF v2 files when a step's write is skipped by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4921\n* docs: clarify native ATIF v2 support in Harbor by @alexgshaw in https://github.com/harbor-framework/harbor/pull/4925\n\n\n**Full Changelog**: https://github.com/harbor-framework/harbor/compare/v0.29.0...v0.30.0",
-  "mentions_count": 2
+  "tarball_url": "https://api.github.com/repos/harbor-framework/harbor/tarball/v0.31.0",
+  "zipball_url": "https://api.github.com/repos/harbor-framework/harbor/zipball/v0.31.0",
+  "body": "## What's Changed\n* docs: add the ATIF v2 news post and the v0.29 and v0.30 changelog highlights by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4929\n* feat: add a shared trajectory loader and show v2-only trials in the viewer by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4934\n* fix(cli): escape bracketed text that Rich drops from help by @albertlieyingadrian in https://github.com/harbor-framework/harbor/pull/4495\n* Accept Hub share links in harbor download and harbor run -d by @andy-zhou in https://github.com/harbor-framework/harbor/pull/4832\n* feat: write ATIF v2 for Antigravity CLI by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4927\n* fix: point harbor analyze at the ATIF v2 file when a trial has no v1 trajectory by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4941\n* fix: show the user-agent trajectory in the viewer for v2-only simulated-user trials by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4942\n* LangSmith environment: create sandboxes with the async SDK client by @langchain-infra in https://github.com/harbor-framework/harbor/pull/4893\n* perf(daytona): check short session commands after 100 ms by @danielgraviet in https://github.com/harbor-framework/harbor/pull/4933\n* fix(daytona): fail fast when root exec requires elevation by @wlu03 in https://github.com/harbor-framework/harbor/pull/4725\n* fix(modal): keep archive packing and extraction off the event loop by @omkaark in https://github.com/harbor-framework/harbor/pull/4955\n* fix(environments): pack and extract archives off the event loop on Modal and Daytona by @howardjaw in https://github.com/harbor-framework/harbor/pull/4781\n* fix(daytona): bound session command poll and log RPCs with per-call timeout by @sikadisamadeisi in https://github.com/harbor-framework/harbor/pull/4660\n* feat(daytona-v2): allow selecting CPU type and architecture by @rovle in https://github.com/harbor-framework/harbor/pull/4971\n* fix(daytona): preserve sandbox credentials and allow explicit clears by @alexgshaw in https://github.com/harbor-framework/harbor/pull/4963\n* Harden sandbox file transfers, network policies and task input handling by @stbenjam in https://github.com/harbor-framework/harbor/pull/4979\n\n## New Contributors\n* @albertlieyingadrian made their first contribution in https://github.com/harbor-framework/harbor/pull/4495\n* @wlu03 made their first contribution in https://github.com/harbor-framework/harbor/pull/4725\n* @omkaark made their first contribution in https://github.com/harbor-framework/harbor/pull/4955\n* @howardjaw made their first contribution in https://github.com/harbor-framework/harbor/pull/4781\n* @sikadisamadeisi made their first contribution in https://github.com/harbor-framework/harbor/pull/4660\n\n**Full Changelog**: https://github.com/harbor-framework/harbor/compare/v0.30.0...v0.31.0",
+  "mentions_count": 12
 }
