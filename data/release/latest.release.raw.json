@@ -41,5 +41,17 @@
   "tarball_url": "https://api.github.com/repos/harbor-framework/harbor/tarball/v0.31.0",
   "zipball_url": "https://api.github.com/repos/harbor-framework/harbor/zipball/v0.31.0",
   "body": "## What's Changed\n* docs: add the ATIF v2 news post and the v0.29 and v0.30 changelog highlights by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4929\n* feat: add a shared trajectory loader and show v2-only trials in the viewer by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4934\n* fix(cli): escape bracketed text that Rich drops from help by @albertlieyingadrian in https://github.com/harbor-framework/harbor/pull/4495\n* Accept Hub share links in harbor download and harbor run -d by @andy-zhou in https://github.com/harbor-framework/harbor/pull/4832\n* feat: write ATIF v2 for Antigravity CLI by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4927\n* fix: point harbor analyze at the ATIF v2 file when a trial has no v1 trajectory by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4941\n* fix: show the user-agent trajectory in the viewer for v2-only simulated-user trials by @kobe0938 in https://github.com/harbor-framework/harbor/pull/4942\n* LangSmith environment: create sandboxes with the async SDK client by @langchain-infra in https://github.com/harbor-framework/harbor/pull/4893\n* perf(daytona): check short session commands after 100 ms by @danielgraviet in https://github.com/harbor-framework/harbor/pull/4933\n* fix(daytona): fail fast when root exec requires elevation by @wlu03 in https://github.com/harbor-framework/harbor/pull/4725\n* fix(modal): keep archive packing and extraction off the event loop by @omkaark in https://github.com/harbor-framework/harbor/pull/4955\n* fix(environments): pack and extract archives off the event loop on Modal and Daytona by @howardjaw in https://github.com/harbor-framework/harbor/pull/4781\n* fix(daytona): bound session command poll and log RPCs with per-call timeout by @sikadisamadeisi in https://github.com/harbor-framework/harbor/pull/4660\n* feat(daytona-v2): allow selecting CPU type and architecture by @rovle in https://github.com/harbor-framework/harbor/pull/4971\n* fix(daytona): preserve sandbox credentials and allow explicit clears by @alexgshaw in https://github.com/harbor-framework/harbor/pull/4963\n* Harden sandbox file transfers, network policies and task input handling by @stbenjam in https://github.com/harbor-framework/harbor/pull/4979\n\n## New Contributors\n* @albertlieyingadrian made their first contribution in https://github.com/harbor-framework/harbor/pull/4495\n* @wlu03 made their first contribution in https://github.com/harbor-framework/harbor/pull/4725\n* @omkaark made their first contribution in https://github.com/harbor-framework/harbor/pull/4955\n* @howardjaw made their first contribution in https://github.com/harbor-framework/harbor/pull/4781\n* @sikadisamadeisi made their first contribution in https://github.com/harbor-framework/harbor/pull/4660\n\n**Full Changelog**: https://github.com/harbor-framework/harbor/compare/v0.30.0...v0.31.0",
+  "reactions": {
+    "url": "https://api.github.com/repos/harbor-framework/harbor/releases/491971256/reactions",
+    "total_count": 2,
+    "+1": 2,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
   "mentions_count": 12
 }
