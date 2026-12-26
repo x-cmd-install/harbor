@@ -37,22 +37,22 @@ Total: **952,100** lines of code across **2732** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,392 · **Forks**: 2,515 · **Open issues**: 734 · **Contributors**: 445
+- **Stars**: 8,417 · **Forks**: 2,519 · **Open issues**: 735 · **Contributors**: 445
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 1742 · **Open PRs**: 754 · **Closed issues**: 250 · **Open issues**: 484 · **Commits**: 2208
+- **Releases**: 36 · **Merged PRs**: 1742 · **Open PRs**: 756 · **Closed issues**: 250 · **Open issues**: 485 · **Commits**: 2208
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 16 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-30 | 36 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-04 | 36 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-26 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-31 | 36 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-05 | 36 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for harbor lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:05:33Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:42:19Z._
